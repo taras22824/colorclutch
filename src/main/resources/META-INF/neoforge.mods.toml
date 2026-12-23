@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="colorclutch"
+version="1.0.0"
+displayName="Color Clutch"
+
+[[dependencies.colorclutch]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.0-beta,)"
+side="BOTH"
+
+[[dependencies.colorclutch]]
+modId="minecraft"
+type="required"
+versionRange="[26.4]"
+side="BOTH"
